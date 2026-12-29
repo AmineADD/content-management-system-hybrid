@@ -43,7 +43,7 @@ const NO_RECAP = "__none__";
 
 type ActiveFilter = "any" | "active" | "inactive";
 // Filters applied on first load and restored by Reset.
-const DEFAULT_MIN_MESSAGES = "3";
+const DEFAULT_MIN_MESSAGES = "0";
 const DEFAULT_ACTIVE_FILTER: ActiveFilter = "active";
 
 type SortKey = "newest" | "oldest" | "next_event";
